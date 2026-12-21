@@ -39,15 +39,19 @@
     <div id="workdayCount" class="workday-count"></div>
 
     <main class="calendar-card">
-      <button type="button" class="nav-btn prev no-print" id="btnPrev" aria-label="Bulan sebelumnya">&#10094;</button>
-      <button type="button" class="nav-btn next no-print" id="btnNext" aria-label="Bulan berikutnya">&#10095;</button>
 
       <div class="calendar-wrap" id="calendarWrap">
         <div class="calendar-slide" id="calendarSlide">
           <table class="calendar" aria-label="Kalender kerja">
             <thead>
               <tr class="month-row">
-                <th colspan="8"><span id="monthTitle" aria-live="polite">Januari 2027</span></th>
+                <th colspan="8">
+                  <div class="month-header">
+                    <button type="button" class="nav-btn prev no-print" id="btnPrev" aria-label="Bulan sebelumnya">&#10094;</button>
+                    <span id="monthTitle" aria-live="polite">Januari 2027</span>
+                    <button type="button" class="nav-btn next no-print" id="btnNext" aria-label="Bulan berikutnya">&#10095;</button>
+                  </div>
+                </th>
               </tr>
               <tr class="day-row">
                 <th>Senin</th>
