@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e60012">
+  <title>Kalender Kerja Sharp</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+</head>
+
+<body>
+  <div class="app">
+
+    <h1 class="app-title">
+      <span class="title-dark">KALENDER KERJA</span>
+      <span class="title-sharp">SHARP</span>
+    </h1>
+
+    <div class="toolbar no-print">
+      <div class="group-pick">
+        <label for="groupSelect">Grup</label>
+        <select id="groupSelect">
+          <option value="Ahmad Marus">Ahmad Marus</option>
+          <option value="Wawan">Wawan</option>
+          <option value="Iwan Nugraha">Iwan Nugraha</option>
+        </select>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn primary" id="btnToday">Hari Ini</button>
+        <button type="button" class="btn" id="btnPrint">Cetak</button>
+        <button type="button" class="btn" id="btnInstall">Pasang</button>
+        <button type="button" class="btn" id="btnInfo">ⓘ Informasi</button>
+      </div>
+    </div>
+
+    <div id="workdayCount" class="workday-count"></div>
+
+    <main class="calendar-card">
+      <button type="button" class="nav-btn prev no-print" id="btnPrev" aria-label="Bulan sebelumnya">&#10094;</button>
+      <button type="button" class="nav-btn next no-print" id="btnNext" aria-label="Bulan berikutnya">&#10095;</button>
+
+      <div class="calendar-wrap" id="calendarWrap">
+        <div class="calendar-slide" id="calendarSlide">
+          <table class="calendar" aria-label="Kalender kerja">
+            <thead>
+              <tr class="month-row">
+                <th colspan="8"><span id="monthTitle" aria-live="polite">Januari 2027</span></th>
+              </tr>
+              <tr class="day-row">
+                <th>Senin</th>
+                <th>Selasa</th>
+                <th>Rabu</th>
+                <th>Kamis</th>
+                <th>Jumat</th>
+                <th>Sabtu</th>
+                <th>Minggu</th>
+                <th class="shift-head">Shift<small id="shiftGroupName"></small></th>
+              </tr>
+            </thead>
+            <tbody id="calendarBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <section class="info-section">
+      <div id="infoContainer"></div>
+    </section>
+
+  </div>
+
+  <footer class="app-footer no-print">
+    <div class="footer-actions">
+      <a href="assets/Kalender Kerja 2027.pdf" target="_blank" rel="noopener noreferrer" class="footer-pdf-btn">
+        <span aria-hidden="true">📄</span>
+        Unduh Kalender Kerja Resmi (PDF)
+      </a>
+    </div>
+
+    <p class="footer-copy">
+      &copy; 2026 <strong>Kalender Kerja Sharp</strong> &middot; Dikembangkan oleh Hamba Allah.
+    </p>
+
+    <p class="footer-support">
+      Jika terjadi kesalahan atau bug,
+      <a href="https://wa.me/6287898711430?text=Halo%20Tuan%20Muda%2C%20saya%20ingin%20melaporkan%20kesalahan%2Fbug%20pada%20Kalender%20Kerja%20Sharp."
+        target="_blank" rel="noopener noreferrer" class="footer-wa-link">hubungi development</a>.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
