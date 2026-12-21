@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "kalender-sharp-2027-v1";
+const CACHE_NAME = "kalender-sharp-2027-v2";
 
 const FILES_TO_CACHE = [
   "./",
