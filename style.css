@@ -120,27 +120,41 @@ select { padding: 8px 14px; min-width: 160px; font-weight: 600; }
 @keyframes slideNext { from { opacity: 0; transform: translateX(26px); } to { opacity: 1; transform: none; } }
 @keyframes slidePrev { from { opacity: 0; transform: translateX(-26px); } to { opacity: 1; transform: none; } }
 
-.nav-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 10;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  border: 1px solid rgba(226, 232, 240, 0.9);
-  background: rgba(255, 255, 255, 0.72);
-  -webkit-backdrop-filter: blur(4px);
-  backdrop-filter: blur(4px);
-  color: var(--ink);
-  font-size: 0.9rem;
-  cursor: pointer;
-  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.14);
-  transition: background 0.15s;
+.month-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
 }
-.nav-btn:hover { background: rgba(255, 255, 255, 0.95); }
-.nav-btn.prev { left: 4px; }
-.nav-btn.next { right: 4px; }
+
+.nav-btn {
+  position: static;
+  transform: none;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #f8fafc;
+  color: var(--ink);
+  font-size: 0.85rem;
+  opacity: 1;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.nav-btn:hover {
+  background: #eef2ff;
+  border-color: #bfdbfe;
+}
+
+.nav-btn:active {
+  transform: scale(0.95);
+}
 
 .calendar {
   width: 100%;
@@ -368,7 +382,12 @@ select { padding: 8px 14px; min-width: 160px; font-weight: 600; }
   .shift-box { border-radius: 6px; }
   .shift-box b { font-size: 1.25rem; }
   .shift-box small { display: none; }
-  .nav-btn { width: 32px; height: 32px; font-size: 0.8rem; }
+  .nav-btn {
+  flex: 0 0 28px; width: 28px; height: 28px; font-size: 0.75rem;
+  }
+  .month-header { gap: 10px; }
+  .nav-btn.prev { left: 3px; }
+  .nav-btn.next { right: 3px; }
   .info-section { margin-top: 10px; padding: 0 2px; }
   .info-list li { font-size: 0.73rem; }
   .legend-popup { width: 88vw !important; max-width: 340px !important; }
