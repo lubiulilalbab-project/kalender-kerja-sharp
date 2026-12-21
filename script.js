@@ -300,7 +300,7 @@ window.addEventListener("appinstalled", () => {
   if (window.Swal) {
     Swal.fire({
       title: "Berhasil dipasang",
-      text: "Kalender Kerja Sharp sudah tersedia di layar utama HP Anda.",
+      text: "Tunggu beberapa menit dan Kalender Kerja Sharp sudah tersedia di layar utama HP Anda.",
       icon: "success",
       confirmButtonColor: "#2563eb"
     });
