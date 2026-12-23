@@ -56,9 +56,9 @@ const SHIFT_PATTERN = {
   "Wawan": [1, 3, 2],
   "Ahmad Marus": [2, 1, 3],
   "Iwan Nugraha": [3, 2, 1],
+  "Patrol Agus Budi" : [1,2,3],
   "Patrol Agus Kurniawan" : [3,1,2],
-  "Patrol Rohmad Santoso" : [2,3,1],
-  "Patrol Agus Budi" : [1,2,3]
+  "Patrol Rohmad Santoso" : [2,3,1]
 };
 const ROTATION_ANCHOR = dayNum(2027, 0, 4);
 
